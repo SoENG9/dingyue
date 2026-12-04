@@ -1,0 +1,15 @@
+# 构建产物
+app/out/
+*.apk
+*.aab
+
+# 签名证书（绝不提交到公开仓库）
+*.jks
+*.keystore
+
+# 本地环境
+local.properties
+.env
+*.log
+.DS_Store
+Thumbs.db
